@@ -1,11 +1,17 @@
 #!/bin/bash
-#title          :rtc.sh
-#description    :This script is to sync RTC Time with the System Time and Vice Versa.
-#author         :Bruno Fernandes {brunof@fe.up.pt, 1080557@isep.ipp.pt}
-#date           :29-08-2016
-#version        :1
-#usage          :sudo ./rtc.sh
-#notes          : I only dedicated a couple of hours for this. A lot of validations are needed.
+#==============================================================================
+# Title       : rtc.sh
+# Description : Syncs the RTC time with the system time and vice versa.
+# Author      : Bruno Fernandes {brunof@fe.up.pt, 1080557@isep.ipp.pt}
+# Date        : 29-08-2016
+# Version     : 1
+# Usage       : sudo ./rtc.sh
+# Notes       : I only dedicated a couple of hours for this. A lot of
+#               validations are needed.
+#------------------------------------------------------------------------------
+# Copyright (c) 2016 Bruno Fernandes <bruno.fernandes@tum.de>
+# SPDX-License-Identifier: MIT
+# Licensed under the MIT license. See LICENSE for the full text.
 #==============================================================================
 
 INTERNET="www.google.com"

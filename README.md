@@ -1,5 +1,7 @@
 # This Application is handy if you want your Raspberry Pi clock to be allways synchronized.
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Hardware requirements:
 
     Raspberry Pi v2;
@@ -14,3 +16,6 @@ When running this application for the first time, it will verify the internet ac
 This is a first version with some known bugs. Feel free to contribute ;)
 
 Bruno
+
+## License
+RPi_RTC is free and open source software distributed under the MIT license. See `LICENSE` for the full text.
